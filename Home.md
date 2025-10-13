@@ -1,4 +1,6 @@
-Welcome to the Strategy Unit Data Science team NHP wiki! This wiki is for **internal use only**.
+Welcome to the Strategy Unit Data Science team NHP wiki! 
+
+⚠️ This wiki is for **internal use only** ⚠️
 
 The aim of this wiki is to pull together information about how the model operates in production - its functionality is currently spread across several repositories and it's difficult remembering how it all fits together!
 
