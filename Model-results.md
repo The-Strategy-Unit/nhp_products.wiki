@@ -8,4 +8,7 @@ Visualisations and summaries of results are displayed in the [outputs app](https
 
 # How do I access and work with model results?
 
-Use [{azkit}](https://github.com/The-Strategy-Unit/azkit) and [{reskit}](https://github.com/The-Strategy-Unit/nhp_reskit)
+If using R: Use [{azkit}](https://github.com/The-Strategy-Unit/azkit) and [{reskit}](https://github.com/The-Strategy-Unit/nhp_reskit)
+
+For Python: We have some useful functions in nhp_products
+
