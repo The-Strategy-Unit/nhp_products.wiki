@@ -3,8 +3,11 @@
 # How do the ICB/national level models work?
 
 nhp_model code is a package on GitHub. We tag specific versions of the nhp_model, e.g. v4.2.1.
+
 nhp_model_databricks has as its package dependency the tagged version of nhp_model code, available from GitHub. So for example, you can specify v4.2.1 or v4.1.0 of nhp_model. This is currently specified in the pyproject.toml file.
+
 nhp_model_databricks contains specific Data loading classes for ICB, national and provider level model runs. These tell the nhp_model code to load the data for these runs from Databricks.
+
 nhp_model_databricks repository also has workflow yaml files that tell Databricks what to do. The workflow basically is: look on Azure for params files in a specific folder, then run a specific notebook using those params.
 
 # Current limitations of the ICB/national level models
