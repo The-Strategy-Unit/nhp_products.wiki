@@ -1,3 +1,5 @@
+⚠️ This wiki is for internal use only ⚠️
+
 # Data pipeline
 
 1. As of October 2025 all our data processing happens on Databricks, using the reproducible pipelines in [nhp_data](https://github.com/The-Strategy-Unit/nhp_data)
