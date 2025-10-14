@@ -10,6 +10,8 @@ nhp_model_databricks contains specific Data loading classes for ICB, national an
 
 nhp_model_databricks repository also has workflow yaml files that tell Databricks what to do. The workflow basically is: look on Azure for params files in a specific folder, then run a specific notebook using those params.
 
+nhp_model_databricks basically uses the same extracted parquet data as the provider level model, just samples from it differently. For some of the reference data it reads tables directly from Databricks.
+
 # Current limitations of the ICB/national level models
 
 - We have to manually update all the references to nhp_model versions whenever we launch a new version. 
