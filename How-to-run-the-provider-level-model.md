@@ -1,3 +1,5 @@
+⚠️ This wiki is for internal use only ⚠️
+
 # Use inputs app
 
 NB: This is the "normal" user journey
