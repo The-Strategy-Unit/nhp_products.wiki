@@ -1,0 +1,14 @@
+```mermaid
+---
+config:
+  theme: redux
+  layout: dagre
+  look: classic
+---
+flowchart TD
+    n1["changes to <br>**nhp_model**<br>functionality"] --> n3(["Impact on model params?"]) & n2(["Impact on model results?"]) & n4(["Changes in data required?"])
+    n3 -- Also update --> n5["nhp_inputs<br>nhp_products (qa_model_runs)"]
+    n2 -- Also update --> n6["nhp_products (detailed_results)<br>nhp_outputs<br>nhp_reskit<br>"]
+    n4 -- Also update --> n7["nhp_data<br>nhp_model_databricks<br>"]
+    n1@{ shape: rect}
+```
