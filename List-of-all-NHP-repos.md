@@ -14,6 +14,8 @@ nhp_aci
 
 nhp-api-v2
 
+nhp_inkit
+
 nhp_model_databricks
 
 nhp_products
