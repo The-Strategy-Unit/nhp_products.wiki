@@ -36,4 +36,4 @@
 
 * [nhp_analysis](https://github.com/The-Strategy-Unit/nhp_analysis)
 * [nhp_elicitation_tool](https://github.com/The-Strategy-Unit/nhp_elicitation_tool)
-* [nhp_report_adhocs](https://github.com/The-Strategy-Unit/nhp_report_adhocs)
+* [nhp_output_adhocs](https://github.com/The-Strategy-Unit/nhp_output_adhocs)
