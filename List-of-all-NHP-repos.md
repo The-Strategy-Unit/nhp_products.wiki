@@ -14,29 +14,31 @@ nhp_aci
 
 nhp-api-v2
 
-nhp_reskit
-
 nhp_model_databricks
 
 nhp_products
 
+nhp_reskit
+
 # Secondary products
-
-nhp_mitigator_comparisons_app
-
-nhp_scenario_analysis
-
-nhp_evidence_maps
 
 nhp_community_mitigators
 
+nhp_compare_mitigation_predictions_app
+
+nhp_evidence_maps
+
+nhp_output_reports
+
+nhp_scenario_analysis
+
 # Internal helpers
+
+nhp_mitigators_rationale
 
 nhp_tagged_runs
 
 nhp_tagged_runs_params
-
-nhp_mitigators_rationale
 
 # Planning
 
@@ -47,3 +49,5 @@ nhp_planning
 nhp_analysis
 
 nhp_elicitation_tool
+
+nhp_report_adhocs
