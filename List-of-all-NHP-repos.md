@@ -1,55 +1,39 @@
 # Core
 
-nhp_model
-
-nhp_inputs
-
-nhp_outputs
-
-nhp_data
+* [nhp_model](https://github.com/The-Strategy-Unit/nhp_model)
+* [nhp_inputs](https://github.com/The-Strategy-Unit/nhp_inputs)
+* [nhp_outputs](https://github.com/The-Strategy-Unit/nhp_outputs)
+* [nhp_data](https://github.com/The-Strategy-Unit/nhp_data)
 
 # Core support
 
-nhp_aci
-
-nhp-api-v2
-
-nhp_inkit
-
-nhp_model_databricks
-
-nhp_products
-
-nhp_reskit
+* [nhp_aci](https://github.com/The-Strategy-Unit/nhp_aci)
+* [nhp-api-v2](https://github.com/The-Strategy-Unit/api)
+* [nhp_inkit](https://github.com/The-Strategy-Unit/nhp_inkit)
+* [nhp_model_databricks](https://github.com/The-Strategy-Unit/nhp_model_databricks)
+* [nhp_products](https://github.com/The-Strategy-Unit/nhp_products)
+* [nhp_reskit](https://github.com/The-Strategy-Unit/nhp_reskit)
 
 # Secondary products
 
-nhp_community_mitigators
-
-nhp_compare_mitigation_predictions_app
-
-nhp_evidence_maps
-
-nhp_output_reports
-
-nhp_scenario_analysis
+* [nhp_community_mitigators](https://github.com/The-Strategy-Unit/nhp_community_mitigators)
+* [nhp_compare_mitigation_predictions_app](https://github.com/The-Strategy-Unit/nhp_compare_mitigation_predictions_app)
+* [nhp_evidence_maps](https://github.com/The-Strategy-Unit/nhp_evidence_maps)
+* [nhp_output_reports](https://github.com/The-Strategy-Unit/nhp_output_reports)
+* [nhp_scenario_analysis](https://github.com/The-Strategy-Unit/nhp_scenario_analysis)
 
 # Internal helpers
 
-nhp_mitigators_rationale
-
-nhp_tagged_runs
-
-nhp_tagged_runs_params
+* [nhp_mitigators_rationale](https://github.com/The-Strategy-Unit/nhp_mitigators_rationale)
+* [nhp_tagged_runs](https://github.com/The-Strategy-Unit/nhp_tagged_runs)
+* [nhp_tagged_runs_params](https://github.com/The-Strategy-Unit/nhp_tagged_runs_params)
 
 # Planning
 
-nhp_planning
+* [nhp_planning](https://github.com/The-Strategy-Unit/nhp_planning)
 
 # Ad hoc
 
-nhp_analysis
-
-nhp_elicitation_tool
-
-nhp_report_adhocs
+* [nhp_analysis](https://github.com/The-Strategy-Unit/nhp_analysis)
+* [nhp_elicitation_tool](https://github.com/The-Strategy-Unit/nhp_elicitation_tool)
+* [nhp_report_adhocs](https://github.com/The-Strategy-Unit/nhp_report_adhocs)
