@@ -8,7 +8,7 @@
 # Core support
 
 * [nhp_aci](https://github.com/The-Strategy-Unit/nhp_aci)
-* [nhp-api-v2](https://github.com/The-Strategy-Unit/api)
+* [nhp-api-v2](https://github.com/The-Strategy-Unit/nhp-api-v2)
 * [nhp_inkit](https://github.com/The-Strategy-Unit/nhp_inkit)
 * [nhp_model_databricks](https://github.com/The-Strategy-Unit/nhp_model_databricks)
 * [nhp_products](https://github.com/The-Strategy-Unit/nhp_products)
