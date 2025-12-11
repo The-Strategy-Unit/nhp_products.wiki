@@ -16,7 +16,7 @@
 
 # Secondary products
 
-* [nhp_community_mitigators](https://github.com/The-Strategy-Unit/nhp_community_mitigators)
+* [nhp_CPMA_community](https://github.com/The-Strategy-Unit/nhp_CPMA_community)
 * [nhp_compare_mitigation_predictions_app](https://github.com/The-Strategy-Unit/nhp_compare_mitigation_predictions_app)
 * [nhp_evidence_maps](https://github.com/The-Strategy-Unit/nhp_evidence_maps)
 * [nhp_output_reports](https://github.com/The-Strategy-Unit/nhp_output_reports)
