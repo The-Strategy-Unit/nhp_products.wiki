@@ -19,12 +19,12 @@
 * [nhp_CPMA_community](https://github.com/The-Strategy-Unit/nhp_CPMA_community)
 * [nhp_compare_mitigation_predictions_app](https://github.com/The-Strategy-Unit/nhp_compare_mitigation_predictions_app)
 * [nhp_evidence_maps](https://github.com/The-Strategy-Unit/nhp_evidence_maps)
+* [nhp_mitigators_rationale](https://github.com/The-Strategy-Unit/nhp_mitigators_rationale)
 * [nhp_output_reports](https://github.com/The-Strategy-Unit/nhp_output_reports)
 * [nhp_scenario_analysis](https://github.com/The-Strategy-Unit/nhp_scenario_analysis)
 
 # Internal helpers
 
-* [nhp_mitigators_rationale](https://github.com/The-Strategy-Unit/nhp_mitigators_rationale)
 * [nhp_tagged_runs](https://github.com/The-Strategy-Unit/nhp_tagged_runs)
 * [nhp_tagged_runs_params](https://github.com/The-Strategy-Unit/nhp_tagged_runs_params)
 
