@@ -23,6 +23,11 @@
 * [nhp_output_reports](https://github.com/The-Strategy-Unit/nhp_output_reports)
 * [nhp_scenario_analysis](https://github.com/The-Strategy-Unit/nhp_scenario_analysis)
 
+# Capacity conversion
+
+* [nhp_functional_area_mapping](https://github.com/The-Strategy-Unit/nhp_functional_area_mapping)
+* [nhp_capacity_conversion_logic](https://github.com/The-Strategy-Unit/nhp_capacity_conversion_logic)
+
 # Internal helpers ([#nhp-internal-helpers](https://github.com/topics/nhp-internal-helpers))
 
 * [nhp_tagged_runs](https://github.com/The-Strategy-Unit/nhp_tagged_runs)
