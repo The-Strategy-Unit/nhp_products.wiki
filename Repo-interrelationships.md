@@ -12,3 +12,17 @@ flowchart TD
     n4 -- Also update --> n7["nhp_data<br>nhp_model_databricks<br>"]
     n1@{ shape: rect}
 ```
+
+```mermaid
+---
+config:
+  theme: redux
+  layout: dagre
+  look: classic
+---
+flowchart TD
+    n1["changes to <br>**nhp_data**<br>functionality"] -->  n2(["Impact on inputs data?"]) & n4(["Impact on model data?"])
+    n2 -- Also update --> n6["nhp_inputs<br>tpma-explorer<br>"]
+    n4 -- Also update --> n7["nhp_model_databricks<br>nhp_model<br> nhp_products"]
+    n1@{ shape: rect}
+```
