@@ -45,6 +45,7 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 
 * [nhp_tagged_runs](https://github.com/The-Strategy-Unit/nhp_tagged_runs)
 * [nhp_tagged_runs_params](https://github.com/The-Strategy-Unit/nhp_tagged_runs_params)
+* [nhp_set_model_params](https://github.com/The-Strategy-Unit/nhp_set_model_params)
 
 ## Planning ([#nhp-planning](https://github.com/topics/nhp-planning))
 
