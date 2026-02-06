@@ -14,9 +14,9 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 ## Core ([#nhp-core](https://github.com/topics/nhp-core))
 
 * [nhp_model](https://github.com/The-Strategy-Unit/nhp_model)
+* [nhp_data](https://github.com/The-Strategy-Unit/nhp_data)
 * [nhp_inputs](https://github.com/The-Strategy-Unit/nhp_inputs)
 * [nhp_outputs](https://github.com/The-Strategy-Unit/nhp_outputs)
-* [nhp_data](https://github.com/The-Strategy-Unit/nhp_data)
 
 ## Core support ([#nhp-support](https://github.com/topics/nhp-support))
 
@@ -38,14 +38,15 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 
 ## Capacity conversion
 
-* [nhp_functional_area_mapping](https://github.com/The-Strategy-Unit/nhp_functional_area_mapping)
 * [nhp_capacity_conversion_logic](https://github.com/The-Strategy-Unit/nhp_capacity_conversion_logic)
+* [nhp_functional_area_mapping](https://github.com/The-Strategy-Unit/nhp_functional_area_mapping)
 
 ## Internal helpers ([#nhp-internal-helpers](https://github.com/topics/nhp-internal-helpers))
 
+* [nhp_set_model_params](https://github.com/The-Strategy-Unit/nhp_set_model_params)
+* [nhp_tag_runs_tui](https://github.com/The-Strategy-Unit/nhp_tag_runs_tui)
 * [nhp_tagged_runs](https://github.com/The-Strategy-Unit/nhp_tagged_runs)
 * [nhp_tagged_runs_params](https://github.com/The-Strategy-Unit/nhp_tagged_runs_params)
-* [nhp_set_model_params](https://github.com/The-Strategy-Unit/nhp_set_model_params)
 
 ## Planning ([#nhp-planning](https://github.com/topics/nhp-planning))
 
