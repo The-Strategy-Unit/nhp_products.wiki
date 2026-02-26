@@ -45,7 +45,7 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 ## Internal helpers ([#nhp-internal-helpers](https://github.com/topics/nhp-internal-helpers))
 
 * [nhp_set_model_params](https://github.com/The-Strategy-Unit/nhp_set_model_params)
-* [nhp_tag_runs_tui](https://github.com/The-Strategy-Unit/nhp_tag_runs_tui)
+* [nhp_ats_tui](https://github.com/The-Strategy-Unit/nhp_ats_tui)
 * [nhp_tagged_runs](https://github.com/The-Strategy-Unit/nhp_tagged_runs)
 * [nhp_tagged_runs_params](https://github.com/The-Strategy-Unit/nhp_tagged_runs_params)
 
