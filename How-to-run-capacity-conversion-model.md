@@ -1,6 +1,4 @@
-1. Run scenario with full model results
-
-For a NHP model run to be converted to capacity, full model results must exist for the scenario. [Use nhp_products to run a scenario with full results](https://github.com/The-Strategy-Unit/nhp_products?tab=readme-ov-file#run-scenario-with-full-results).
+1. Run scenario with full model results. For a NHP model run to be converted to capacity, full model results must exist for the scenario. [Use nhp_products to run a scenario with full results](https://github.com/The-Strategy-Unit/nhp_products?tab=readme-ov-file#run-scenario-with-full-results).
 
 1. Run `generate_token.ps1` PowerShell script in nhp_functional_area_mapping to generate temporary SAS tokens for Databricks
 
