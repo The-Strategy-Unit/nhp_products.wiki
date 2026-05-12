@@ -34,7 +34,7 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 * [nhp_evidence_maps](https://github.com/The-Strategy-Unit/nhp_evidence_maps)
 * [nhp_tpma_rationale](https://github.com/The-Strategy-Unit/nhp_tpma_rationale)
 * [nhp_output_reports](https://github.com/The-Strategy-Unit/nhp_output_reports)
-* [nhp_scenario_analysis](https://github.com/The-Strategy-Unit/nhp_scenario_analysis)
+* [nhp_scenario_comparison](https://github.com/The-Strategy-Unit/nhp_scenario_comparison)
 
 ## Capacity conversion
 
