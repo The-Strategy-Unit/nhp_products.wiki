@@ -32,7 +32,7 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 * [nhp_CPMA_community](https://github.com/The-Strategy-Unit/nhp_CPMA_community)
 * [nhp_compare_mitigation_predictions_app](https://github.com/The-Strategy-Unit/nhp_compare_mitigation_predictions_app)
 * [nhp_evidence_maps](https://github.com/The-Strategy-Unit/nhp_evidence_maps)
-* [nhp_mitigators_rationale](https://github.com/The-Strategy-Unit/nhp_mitigators_rationale)
+* [nhp_tpma_rationale](https://github.com/The-Strategy-Unit/nhp_tpma_rationale)
 * [nhp_output_reports](https://github.com/The-Strategy-Unit/nhp_output_reports)
 * [nhp_scenario_analysis](https://github.com/The-Strategy-Unit/nhp_scenario_analysis)
 
