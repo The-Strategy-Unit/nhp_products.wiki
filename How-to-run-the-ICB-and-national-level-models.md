@@ -21,7 +21,7 @@ nhp_model_databricks basically uses the same extracted parquet data as the provi
     - Full model results for OP and ECDS
 - Note that Expat/repat is not relevant to ICB/national level models
 - Note also that national model samples data at 0.01 by default and [does not scale the results back up](https://github.com/The-Strategy-Unit/nhp_model_databricks/issues/10), which can be confusing.
-- There are no JSON model results for the ICB model run because the file size is too large. There are still JSON model results for the provider and national level models.
+- There are no JSON model results for the ICB model run because the file size is too large. There are still JSON model results for the provider and national level models. [Full details](https://github.com/The-Strategy-Unit/nhp_model_databricks/issues/28)
 
 # How do I run a local/national/ICB level run using nhp_model_databricks?
 
