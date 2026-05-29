@@ -27,7 +27,6 @@ nhp_model_databricks basically uses the same extracted parquet data as the provi
 
 1. Prepare your params. Note [the handy new functions](https://connect.strategyunitwm.nhs.uk/nhp/model_documentation/#generating-sample-parameters) in nhp_model if using sample params
 1. Save them in the right folder here: `/Volumes/nhp/model_data/queue` NOTE: I can’t find it on Azure Storage Explorer for some reason, only on Databricks?
-1. ⚠️ [Temporary workaround](https://github.com/The-Strategy-Unit/nhp_model_databricks/issues/27) as of v5.0 - run `generate_token.ps1` in the nhp_model_databricks repo. You will need some environment variables which can be obtained from @yiwen-h
 1. Go to "Jobs and Pipelines" on Databricks and kick off the correct job. NOTE: Currently we only have dev workflows deployed, these do not auto-update when we do a new release but this is a [planned future development](https://github.com/The-Strategy-Unit/nhp_model_databricks/issues/8). Currently you have to pull from main, then deploy the asset bundles yourself. Currently only YiWen and Tom know how to do this.
 1. Wait for workflows to complete. Results can be viewed on Azure as per usual, and on the Outputs app. Currently outputs both JSON and parquet results but we hope to deprecate JSON soon.
 
