@@ -17,6 +17,6 @@ This is currently for dev purposes only. It is not truly synthetic and should be
 
 # Data access through products
 
-A person (Provider/ICB) assigned to groups on Posit Connect when their account is set up. Each Provider group corresponds to the Provider dataset and where a person requires access across several Providers they will be added to each group. 
+A person (Provider/ICB) assigned to groups on Posit Connect when their account is set up. Each Provider group corresponds to the Provider dataset and where a person requires access across several Providers they will be added to each group. In most cases, data set corresponds to a particular Trust code. 
 
 There are particular special cases where the user is assigned to either `nhp_devs` or `nhp_power_users` and this will give them greater access to datasets in some products (depending on how they are coded).
