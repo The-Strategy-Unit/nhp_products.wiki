@@ -15,6 +15,7 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 
 * [nhp_model](https://github.com/The-Strategy-Unit/nhp_model)
 * [nhp_data](https://github.com/The-Strategy-Unit/nhp_data)
+* [nhp_inputs_selection_app](https://github.com/The-Strategy-Unit/nhp_inputs_selection_app)
 * [nhp_inputs](https://github.com/The-Strategy-Unit/nhp_inputs)
 * [nhp_outputs](https://github.com/The-Strategy-Unit/nhp_outputs)
 
