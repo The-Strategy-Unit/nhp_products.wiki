@@ -57,6 +57,6 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 
 ## Ad hoc ([#nhp-adhoc](https://github.com/topics/nhp-adhoc))
 
-* [nhp_analysis](https://github.com/The-Strategy-Unit/nhp_analysis)
+* [nhp_analysis](https://github.com/The-Strategy-Unit/nhp_analysis) (private)
 * [nhp_elicitation_tool](https://github.com/The-Strategy-Unit/nhp_elicitation_tool)
-* [nhp_output_adhocs](https://github.com/The-Strategy-Unit/nhp_output_adhocs)
+* [nhp_output_adhocs](https://github.com/The-Strategy-Unit/nhp_output_adhocs) (private)
