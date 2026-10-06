@@ -50,7 +50,6 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 * [nhp_ats_backup](https://github.com/The-Strategy-Unit/nhp_ats_backup)
 * [nhp_tagged_runs](https://github.com/The-Strategy-Unit/nhp_tagged_runs)
 * [nhp_tagged_runs_params](https://github.com/The-Strategy-Unit/nhp_tagged_runs_params)
-* [nhp_ats_backup](https://github.com/The-Strategy-Unit/nhp_ats_backup)
 
 ## Planning ([#nhp-planning](https://github.com/topics/nhp-planning))
 
