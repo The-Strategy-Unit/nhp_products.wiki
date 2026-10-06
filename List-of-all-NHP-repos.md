@@ -43,7 +43,7 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 * [nhp_functional_area_mapping](https://github.com/The-Strategy-Unit/nhp_functional_area_mapping)
 * [capacity_conversion_documentation](https://github.com/The-Strategy-Unit/capacity_conversion_documentation)
 
-## Internal helpers ([#nhp-internal-helpers](https://github.com/topics/nhp-internal-helper))
+## Internal helpers ([#nhp-internal-helper](https://github.com/topics/nhp-internal-helper))
 
 * [nhp_set_model_params](https://github.com/The-Strategy-Unit/nhp_set_model_params)
 * [nhp_ats_tui](https://github.com/The-Strategy-Unit/nhp_ats_tui)
