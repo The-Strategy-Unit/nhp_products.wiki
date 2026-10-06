@@ -27,7 +27,6 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 * [nhp_model_databricks](https://github.com/The-Strategy-Unit/nhp_model_databricks)
 * [nhp_products](https://github.com/The-Strategy-Unit/nhp_products)
 * [nhp_reskit](https://github.com/The-Strategy-Unit/nhp_reskit)
-* [azkit](https://github.com/The-Strategy-Unit/azkit)
 
 ## Secondary products ([#nhp-secondary](https://github.com/topics/nhp-secondary))
 
