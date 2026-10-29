@@ -40,7 +40,7 @@ See [the repo interrelationships page](https://github.com/The-Strategy-Unit/nhp_
 
 * [nhp_capacity_conversion_logic](https://github.com/The-Strategy-Unit/nhp_capacity_conversion_logic)
 * [nhp_functional_area_mapping](https://github.com/The-Strategy-Unit/nhp_functional_area_mapping)
-* [capacity_conversion_documentation](https://github.com/The-Strategy-Unit/capacity_conversion_documentation)
+* [open-plan-docs](https://github.com/The-Strategy-Unit/open-plan-docs)
 
 ## Internal helpers ([#nhp-internal-helper](https://github.com/topics/nhp-internal-helper))
 
