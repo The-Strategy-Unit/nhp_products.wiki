@@ -38,7 +38,7 @@ nhp_model_databricks basically uses the same extracted parquet data as the provi
     1. `git clone git@github.com:The-Strategy-Unit/nhp_model_databricks.git`
     1. `cd nhp_model_databricks`
     1. `git switch udal_migration`
-1. Prepare your params. Note [the handy new functions][nm_params] in nhp_model if using sample params
+1. Prepare your params and store these in a `param_files` folder of the repo directory. Note [the handy new functions][nm_params] in nhp_model.
 1. Follow the instructions in the README on the [`udal_migration`][um_branch] branch of `nhp_model_databricks`. Namely, at the terminal:
     1. create and edit a `.env` file, adding the necessary values (DS colleagues can supply these)
     1. `databricks auth login` and follow instructions to authenticate with databricks
