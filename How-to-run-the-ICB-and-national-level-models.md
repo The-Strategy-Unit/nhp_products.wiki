@@ -30,6 +30,24 @@ nhp_model_databricks basically uses the same extracted parquet data as the provi
 1. Go to "Jobs and Pipelines" on Databricks and kick off the correct job. NOTE: Currently we only have dev workflows deployed, these do not auto-update when we do a new release but this is a [planned future development](https://github.com/The-Strategy-Unit/nhp_model_databricks/issues/8). Currently you have to pull from main, then deploy the asset bundles yourself. Currently only YiWen and Tom know how to do this.
 1. Wait for workflows to complete. Results can be viewed on Azure as per usual, and on the Outputs app. Currently outputs both JSON and parquet results but we hope to deprecate JSON soon.
 
+# How do I run a local/national/ICB level run using nhp_model_databricks on UDAL?
+
+1. Log into UDAL :-)
+1. At the terminal:
+    1. `cd` to a suitable location
+    1. `git clone git@github.com:The-Strategy-Unit/nhp_model_databricks.git`
+    1. `cd nhp_model_databricks`
+    1. `git switch udal_migration`
+1. Create params files as necessary, and store these in a `param_files` folder of the repo directory
+1. Follow the instructions in the README on the [`udal_migration`][um_branch] branch of `nhp_model_databricks`. Namely, at the terminal:
+    1. create and edit a `.env` file, adding the necessary values (DS colleagues can supply these)
+    1. `databricks auth login` and follow instructions to authenticate with databricks
+    1. `uv sync` (repeat if any errors occur, until it shows as complete)
+    1. `uv run nhp_databricks_tui`
+    1. Wait for the TUI interface to come up (it can take several seconds to appear)
+
+[um_branch]: https://github.com/The-Strategy-Unit/nhp_model_databricks/tree/udal_migration
+
 
 # How to develop ICB/national level models 
 
