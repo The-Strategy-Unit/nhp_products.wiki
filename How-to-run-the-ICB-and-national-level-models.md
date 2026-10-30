@@ -25,7 +25,7 @@ nhp_model_databricks basically uses the same extracted parquet data as the provi
 
 # How do I run a local/national/ICB level run using nhp_model_databricks?
 
-1. Prepare your params. Note [the handy new functions](https://connect.strategyunitwm.nhs.uk/nhp/model_documentation/#generating-sample-parameters) in nhp_model if using sample params
+1. Prepare your params. Note [the handy new functions][nm_params] in nhp_model if using sample params
 1. Save them in the right folder here: `/Volumes/nhp/model_data/queue` NOTE: I can’t find it on Azure Storage Explorer for some reason, only on Databricks?
 1. Go to "Jobs and Pipelines" on Databricks and kick off the correct job. NOTE: Currently we only have dev workflows deployed, these do not auto-update when we do a new release but this is a [planned future development](https://github.com/The-Strategy-Unit/nhp_model_databricks/issues/8). Currently you have to pull from main, then deploy the asset bundles yourself. Currently only YiWen and Tom know how to do this.
 1. Wait for workflows to complete. Results can be viewed on Azure as per usual, and on the Outputs app. Currently outputs both JSON and parquet results but we hope to deprecate JSON soon.
@@ -38,7 +38,7 @@ nhp_model_databricks basically uses the same extracted parquet data as the provi
     1. `git clone git@github.com:The-Strategy-Unit/nhp_model_databricks.git`
     1. `cd nhp_model_databricks`
     1. `git switch udal_migration`
-1. Create params files as necessary, and store these in a `param_files` folder of the repo directory
+1. Prepare your params. Note [the handy new functions][nm_params] in nhp_model if using sample params
 1. Follow the instructions in the README on the [`udal_migration`][um_branch] branch of `nhp_model_databricks`. Namely, at the terminal:
     1. create and edit a `.env` file, adding the necessary values (DS colleagues can supply these)
     1. `databricks auth login` and follow instructions to authenticate with databricks
@@ -46,6 +46,7 @@ nhp_model_databricks basically uses the same extracted parquet data as the provi
     1. `uv run nhp_databricks_tui`
     1. Wait for the TUI interface to come up (it can take several seconds to appear)
 
+[nm_params]: https://connect.strategyunitwm.nhs.uk/nhp/model_documentation/#generating-sample-parameters
 [um_branch]: https://github.com/The-Strategy-Unit/nhp_model_databricks/tree/udal_migration
 
 
