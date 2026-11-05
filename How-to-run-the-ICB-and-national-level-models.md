@@ -8,9 +8,9 @@ nhp_model_databricks has as its package dependency the tagged version of nhp_mod
 
 nhp_model_databricks contains specific Data loading classes for ICB, national and provider level model runs. These tell the nhp_model code to load the data for these runs from Databricks.
 
-nhp_model_databricks repository also has workflow yaml files that tell Databricks what to do. The workflow basically is: look on Azure for params files in a specific folder, then run a specific notebook using those params.
+nhp_model_databricks repository has functions to run the model on UDAL in `nhp.databricks.run`. You can use these functions via the TUI (instructions in the README) or via the demo `run.ipynb` notebook in the nhp_model_databricks repo.
 
-nhp_model_databricks basically uses the same extracted parquet data as the provider level model, just samples from it differently. For some of the reference data it reads tables directly from Databricks.
+nhp_model_databricks basically uses the same extracted parquet model data, just samples from it differently. For some of the reference data it reads tables directly from Databricks.
 
 # Current limitations of the ICB/national level models
 
@@ -21,14 +21,6 @@ nhp_model_databricks basically uses the same extracted parquet data as the provi
     - Full model results for OP and ECDS
 - Note that Expat/repat is not relevant to ICB/national level models
 - Note also that national model samples data at 0.01 by default and [does not scale the results back up](https://github.com/The-Strategy-Unit/nhp_model_databricks/issues/10), which can be confusing.
-- There are no JSON model results for the ICB model run because the file size is too large. There are still JSON model results for the provider and national level models. [Full details](https://github.com/The-Strategy-Unit/nhp_model_databricks/issues/28)
-
-# How do I run a local/national/ICB level run using nhp_model_databricks?
-
-1. Prepare your params. Note [the handy new functions][nm_params] in nhp_model if using sample params
-1. Save them in the right folder here: `/Volumes/nhp/model_data/queue` NOTE: I can’t find it on Azure Storage Explorer for some reason, only on Databricks?
-1. Go to "Jobs and Pipelines" on Databricks and kick off the correct job. NOTE: Currently we only have dev workflows deployed, these do not auto-update when we do a new release but this is a [planned future development](https://github.com/The-Strategy-Unit/nhp_model_databricks/issues/8). Currently you have to pull from main, then deploy the asset bundles yourself. Currently only YiWen and Tom know how to do this.
-1. Wait for workflows to complete. Results can be viewed on Azure as per usual, and on the Outputs app. Currently outputs both JSON and parquet results but we hope to deprecate JSON soon.
 
 # How do I run a local/national/ICB level run using nhp_model_databricks on UDAL?
 
@@ -46,16 +38,17 @@ nhp_model_databricks basically uses the same extracted parquet data as the provi
     1. `uv run nhp_databricks_tui`
     1. Wait for the TUI interface to come up (it can take several seconds to appear)
 
+env vars: get the cluster id by looking at compute available to you in databricks, clicking on one of the clusters that you want to use, then copying the id from the browsers url
+
 [nm_params]: https://connect.strategyunitwm.nhs.uk/nhp/model_documentation/#generating-sample-parameters
 [um_branch]: https://github.com/The-Strategy-Unit/nhp_model_databricks/tree/udal_migration
 
 
 # How to develop ICB/national level models 
 
-(this information is correct as of October 2025 - it's very flawed but we're working on improving this)
+(this information is correct as of October 2026 - it's very flawed but we're working on improving this)
 
 1. Develop in nhp_model. 
 1. Once PR approved and pushed to main, when working in nhp_model_databricks, you need to change references to a specific nhp_model version e.g. v4.2.1 to main instead. 
 1. Make your changes to the code in nhp_model_databricks. 
-1. Deploy the nhp_model_databricks workflow to dev on Databricks. Then run it.
-1. If nhp_model_databricks workflow runs successfully, make PR
+1. If nhp_model_databricks runs successfully, make PR
