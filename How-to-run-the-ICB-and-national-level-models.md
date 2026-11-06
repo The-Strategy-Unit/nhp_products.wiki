@@ -6,9 +6,9 @@ nhp_model code is a package on GitHub. We tag specific versions of the nhp_model
 
 nhp_model_databricks has as its package dependency the tagged version of nhp_model code, available from GitHub. So for example, you can specify v4.2.1 or v4.1.0 of nhp_model. This is currently specified in the pyproject.toml file.
 
-nhp_model_databricks contains specific Data loading classes for ICB, national and provider level model runs. These tell the nhp_model code to load the data for these runs from Databricks.
+nhp_model_databricks contains specific Data loading classes for ICB, national and provider level model runs. These tell the nhp_model code to load the data for these runs from Databricks using a UDAL cluster.
 
-nhp_model_databricks repository has functions to run the model on UDAL in `nhp.databricks.run`. You can use these functions via the TUI (instructions in the README) or via the demo `run.ipynb` notebook in the nhp_model_databricks repo.
+nhp_model_databricks repository has functions to run the model on the UDAL virtual machine in `nhp.databricks.run`. You can use these functions via the TUI (instructions in the README) or via the demo `run.ipynb` notebook in the nhp_model_databricks repo.
 
 nhp_model_databricks basically uses the same extracted parquet model data, just samples from it differently. For some of the reference data it reads tables directly from Databricks.
 
