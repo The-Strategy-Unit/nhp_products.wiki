@@ -29,9 +29,9 @@ nhp_model_databricks basically uses the same extracted parquet model data, just 
     1. `cd` to a suitable location
     1. `git clone git@github.com:The-Strategy-Unit/nhp_model_databricks.git`
     1. `cd nhp_model_databricks`
-    1. `git switch udal_migration`
+    1. `git pull` to ensure you have the latest version
 1. Prepare your params and store these in a `param_files` folder of the repo directory. Note [the handy new functions][nm_params] in nhp_model.
-1. Follow the instructions in the README on the [`udal_migration`][um_branch] branch of `nhp_model_databricks`. Namely, at the terminal:
+1. Follow the instructions in the README on the `main` branch of `nhp_model_databricks`. Namely, at the terminal:
     1. create and edit a `.env` file, adding the necessary values (DS colleagues can supply these)
     1. `databricks auth login` and follow instructions to authenticate with databricks
     1. `uv sync` (repeat if any errors occur, until it shows as complete)
@@ -40,8 +40,9 @@ nhp_model_databricks basically uses the same extracted parquet model data, just 
 
 env vars: get the cluster id by looking at compute available to you in databricks, clicking on one of the clusters that you want to use, then copying the id from the browsers url
 
+⚠️⏱️ The model runs on the UDAL virtual machine, which can time out if inactive. So you will have to keep the UDAL virtual machine active during the model runtime. This is about 1.5-2 hours for the ICB model run.
+
 [nm_params]: https://connect.strategyunitwm.nhs.uk/nhp/model_documentation/#generating-sample-parameters
-[um_branch]: https://github.com/The-Strategy-Unit/nhp_model_databricks/tree/udal_migration
 
 
 # How to develop ICB/national level models 
