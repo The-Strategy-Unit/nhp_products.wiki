@@ -21,6 +21,7 @@ nhp_model_databricks basically uses the same extracted parquet model data, just 
     - Full model results for OP and ECDS
 - Note that Expat/repat is not relevant to ICB/national level models
 - Note also that national model samples data at 0.01 by default and [does not scale the results back up](https://github.com/The-Strategy-Unit/nhp_model_databricks/issues/10), which can be confusing.
+- The model runs on the UDAL virtual machine, which can time out if inactive. So you will have to keep the UDAL virtual machine active during the model runtime. This is about 1.5-2 hours for the ICB model run.
 
 # How do I run a local/national/ICB level run using nhp_model_databricks on UDAL?
 
